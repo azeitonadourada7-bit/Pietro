@@ -1,0 +1,29 @@
+div{
+    text-align: center;
+    text-align: justify;
+    margin-top: 0;
+    width: auto;
+}
+.div1{
+    background-image: url("capa.png");
+    background-size: cover;
+    background-attachment: fixed;
+    min-height: 600px;
+}
+.div2{
+    min-height: 400px;
+    margin: 0 auto;
+    text-align: center;
+}
+.div3{
+    background-image: url("capa.png");
+    background-size: cover;
+    background-attachment: fixed;
+    text-align: center;
+    min-height: 200px;
+
+}
+.div4{
+    min-height: 200px;
+    background-attachment: fixed;
+}
